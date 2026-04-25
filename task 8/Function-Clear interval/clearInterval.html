@@ -1,0 +1,27 @@
+<div class="function-page game-screen">
+    <div class="function-panel">
+        <div class="function-header">
+            <h1>Level 8: clearInterval()</h1>
+            <p>Stop a repeating timer before it runs again.</p>
+        </div>
+        <div class="game-box">
+            <div class="detail-block">
+                <h2>Syntax</h2>
+                <pre><code>clearInterval(intervalId);</code></pre>
+            </div>
+            <div class="detail-block">
+                <h2>Purpose</h2>
+                <p>Ends a timer created by setInterval so the callback no longer repeats.</p>
+            </div>
+            <div class="detail-block">
+                <h2>Example</h2>
+                <pre><code>const timerId = setInterval(() =&gt; {
+  console.log('Still running');
+}, 1000);
+
+clearInterval(timerId);</code></pre>
+            </div>
+        </div>
+        <button class="back-button" onclick="app.router.navigate('home')">Exit to Home</button>
+    </div>
+</div>

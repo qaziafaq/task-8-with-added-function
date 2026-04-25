@@ -1,0 +1,26 @@
+<div class="function-page game-screen">
+    <div class="function-panel">
+        <div class="function-header">
+            <h1>Level 11: Destructuring</h1>
+            <p>Pull values from arrays or objects into variables quickly.</p>
+        </div>
+        <div class="game-box">
+            <div class="detail-block">
+                <h2>Syntax</h2>
+                <pre><code>const { x, y } = point;
+const [first, second] = items;</code></pre>
+            </div>
+            <div class="detail-block">
+                <h2>Purpose</h2>
+                <p>Extract multiple values with a concise pattern instead of repeated property access.</p>
+            </div>
+            <div class="detail-block">
+                <h2>Example</h2>
+                <pre><code>const player = { name: 'Ava', level: 5 };
+const { name, level } = player;
+console.log(name, level);</code></pre>
+            </div>
+        </div>
+        <button class="back-button" onclick="app.router.navigate('home')">Exit to Home</button>
+    </div>
+</div>

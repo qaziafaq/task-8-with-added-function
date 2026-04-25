@@ -1,0 +1,29 @@
+<div class="function-page game-screen">
+    <div class="function-panel">
+        <div class="function-header">
+            <h1>Level 7: setInterval()</h1>
+            <p>Repeat a callback on a regular timer.</p>
+        </div>
+        <div class="game-box">
+            <div class="detail-block">
+                <h2>Syntax</h2>
+                <pre><code>setInterval(() =&gt; {
+  // repeat every interval
+}, intervalInMs);</code></pre>
+            </div>
+            <div class="detail-block">
+                <h2>Purpose</h2>
+                <p>Calls a function repeatedly at the specified interval until stopped.</p>
+            </div>
+            <div class="detail-block">
+                <h2>Example</h2>
+                <pre><code>const timerId = setInterval(() =&gt; {
+  console.log('Tick');
+}, 1000);
+
+clearInterval(timerId);</code></pre>
+            </div>
+        </div>
+        <button class="back-button" onclick="app.router.navigate('home')">Exit to Home</button>
+    </div>
+</div>

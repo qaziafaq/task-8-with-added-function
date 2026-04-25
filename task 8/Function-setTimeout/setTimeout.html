@@ -1,0 +1,27 @@
+<div class="function-page game-screen">
+    <div class="function-panel">
+        <div class="function-header">
+            <h1>Level 6: setTimeout()</h1>
+            <p>Delay a callback until the timer reaches zero.</p>
+        </div>
+        <div class="game-box">
+            <div class="detail-block">
+                <h2>Syntax</h2>
+                <pre><code>setTimeout(() =&gt; {
+  // run after delay
+}, delayInMs);</code></pre>
+            </div>
+            <div class="detail-block">
+                <h2>Purpose</h2>
+                <p>Schedules a one-time callback after a given number of milliseconds.</p>
+            </div>
+            <div class="detail-block">
+                <h2>Example</h2>
+                <pre><code>setTimeout(() =&gt; {
+  console.log('Ready after 2 seconds');
+}, 2000);</code></pre>
+            </div>
+        </div>
+        <button class="back-button" onclick="app.router.navigate('home')">Exit to Home</button>
+    </div>
+</div>

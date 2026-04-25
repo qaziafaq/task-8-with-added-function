@@ -1,0 +1,29 @@
+<div class="function-page game-screen">
+    <div class="function-panel">
+        <div class="function-header">
+            <h1>Level 13: Rest Operator</h1>
+            <p>Collect multiple values into a single array or object.</p>
+        </div>
+        <div class="game-box">
+            <div class="detail-block">
+                <h2>Syntax</h2>
+                <pre><code>function attack(...enemies) {
+  return enemies;
+}</code></pre>
+            </div>
+            <div class="detail-block">
+                <h2>Purpose</h2>
+                <p>Gather remaining arguments or properties into one variable for flexible function or object handling.</p>
+            </div>
+            <div class="detail-block">
+                <h2>Example</h2>
+                <pre><code>function sum(...numbers) {
+  return numbers.reduce((a, b) =&gt; a + b, 0);
+}
+
+console.log(sum(1, 2, 3));</code></pre>
+            </div>
+        </div>
+        <button class="back-button" onclick="app.router.navigate('home')">Exit to Home</button>
+    </div>
+</div>
